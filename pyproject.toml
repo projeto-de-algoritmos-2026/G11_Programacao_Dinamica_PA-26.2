@@ -1,0 +1,14 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "knapsack-tactics"
+version = "0.1.0"
+description = "Jogo de duelo por turnos baseado em Programação Dinâmica (Knapsack 0/1) — PA 26.2 Grupo 11"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = ["pygame-ce>=2.5.0"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
