@@ -51,7 +51,11 @@ Gravação da apresentação e demonstração do projeto:
 
 ## Screenshots
 
+![Tela do jogo](prints/tela_do_jogo.png)
 
+![Usando dica](prints/print_usando_dica.png)
+
+![Relatório final Knapsack](prints/relatorio_final_knapsack.png)
 
 ---
 
@@ -102,16 +106,3 @@ Gravação da apresentação e demonstração do projeto:
      PYTHONPATH=src python3 -m knapsack_tactics
      ```
 
-   *(Opcional)* Para jogar no **modo terminal (CLI)**, adicione `--cli`:
-
-   ```powershell
-   $env:PYTHONPATH = "src"
-   python -m knapsack_tactics --cli
-   ```
-
-5. **Execute os testes unitários:**
-
-   ```powershell
-   $env:PYTHONPATH = "src"
-   python -m unittest discover -s tests -v
-   ```
