@@ -45,7 +45,7 @@ $$\max \sum_{i \in S} v_i \quad \text{sujeito a} \quad \sum_{i \in S} w_i \le W,
 
 Gravação da apresentação e demonstração do projeto:
 
-- 📹 **Link do Vídeo:** *(adicionar link da gravação após publicação)*
+- [**Link do Vídeo:**](https://youtu.be/LByqt3seoh8)
 
 ---
 
